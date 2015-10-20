@@ -1,3 +1,1 @@
-![helo](https://github.com/angelamkim/AdaDevAcademy/blob/master/OT1846_Edit.jpg)![test](https://drive.google.com/file/d/0B2fE36CNwp8zQ1IzRFROdE1HUjA/view?usp=sharing)
-
-Welcome to the AdaDevAcademy wiki!
+![Montana counties](https://github.com/angelamkim/AdaDevAcademy/blob/master/montana%20counties.png)![Oregon Territory](https://github.com/angelamkim/AdaDevAcademy/blob/master/OT%201846.png)![Wyoming counties](https://github.com/angelamkim/AdaDevAcademy/blob/master/wyoming-county-map.png)
